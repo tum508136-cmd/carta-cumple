@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>A piece of my heart ♡</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Dancing+Script:wght@400;600;700&family=Lora&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- PANTALLA DE ACCESO -->
+<section id="login">
+    <div class="login-card">
+
+        <div class="envelope">💌</div>
+
+        <p>A LITTLE GIFT FOR YOU</p>
+
+        <h1>A piece of<br>my heart ♡</h1>
+
+        <p>Una pequeña sorpresa para ti, Alexis...</p>
+
+        <form id="loginForm">
+            <input
+                type="password"
+                id="password"
+                placeholder="Nuestra contraseña..."
+                required
+            >
+
+        <button type="submit">Abrir nuestro libro ♡</button>
+
+            <p id="message"></p>
+        </form>
+
+        <span>Con amor, Dalu ♡</span>
+
+    </div>
+</section>
+
+<!-- LIBRO -->
+<div id="scrapbook" style="display: none;">
+
+    <main class="container">
+
+        <div class="book">
+
+            <!-- PÁGINA 1 -->
+            <section class="page active">
+                <div class="cover">
+
+                    <span class="decoration">✿</span>
+
+                    <p class="small-title">
+                        A LITTLE GIFT FOR YOU
+                    </p>
+
+                    <h1>
+                        A piece of<br>
+                        my heart
+                    </h1>
+
+                    <p class="dedication">
+                        Para Alexis, con todo mi amor.
+                    </p>
+
+                    <span class="flower">♡</span>
+
+                    <button type="submit">Abrir nuestro libro ♡</button>
+
+                </div>
+            </section>
+
+            <!-- PÁGINA 2 -->
+            <section class="page">
+                <div class="scrapbook">
+
+                    <h2>¿Quién eres tú para mí?</h2>
+
+                    <img
+                        src="img/papoi.gif"
+                        class="photo"
+                        alt="Nuestro recuerdo">
+
+                    <div class="text-card">
+                        <p>
+                            Hay personas que llegan a nuestras
+                            vidas y hacen que los días tengan
+                            un significado diferente...
+                        </p>
+                    </div>
+
+                    <div class="text-card">
+                        <p>
+                            Y tú tienes un lugar muy especial
+                            en mi historia.
+                        </p>
+                    </div>
+
+                    <span class="decoration">✿</span>
+
+                </div>
+            </section>
+
+            <!-- PÁGINA 3 -->
+            <section class="page">
+                <h2>Nuestros recuerdos</h2>
+
+                <div class="photo-gallery">
+                    <img src="img/ft2.jpg" alt="primer dia">
+                    <img src="img/ft3.jpg" alt="primera foto juntos">
+                    <img src="img/ft4.jpg" alt="cuando me llevaste  la escuelita">
+                </div>
+
+                <p>
+                    Cada pequeño momento merece
+                    un espacio en este libro.
+                </p>
+            </section>
+
+            <!-- PÁGINA 4 -->
+            <section class="page">
+                <h2>Home ♡</h2>
+
+                <div class="definition">
+                    <h3>Home</h3>
+                    <small>/həʊm/ · sustantivo</small>
+
+                    <p>
+                        Ese lugar donde el corazón
+                        encuentra tranquilidad,
+                        donde los momentos pequeños
+                        se convierten en recuerdos
+                        extraordinarios.
+                    </p>
+                </div>
+            </section>
+
+            <!-- PÁGINA 5 -->
+            <section class="page">
+                <h2>Una carta para ti...</h2>
+
+                <div class="letter">
+                    <p>Mi querido Alexis:</p>
+
+                    <p>
+                        Bueno, no se muy bien que decir, ya que sabees que no soy buena con las palabras
+                        pero de alguna manera me gusta expresar lo que siento por medio de estas, ya que siento
+                        que es mas intimo y honesto.
+                    </p>
+
+                    <p>
+                        Te amo, te amo demaciado y no sabes lo feliz que me haces y por eso me gustaria deeseearte
+                        un feliz cumpleaños, corazón. Espero de todo corazón que te la pases muy pero muy bien en este
+                        dia tan importante para ti, bueno tambien para mi ya que este dia nacio el amor de mi vida.
+                        Perdon si solo te puedo dar esto, se que no es lo mejor, que pude darte otra cosa y lo hare, te darte
+                        todos los regalos que pueda darte, solo para reecordarte con cada uno de ellos el amor y lo especial que
+                        eres para mi.
+                    </p>
+
+                    <p>
+                        Sin mas: <br> comiendo con el cumpleañero mas hermoso <br> Feliz cumple mi vida <br> te amamos demaciado <br> gracias mis amores, somos las que somos, estamos las que estamos, no falta ninguna mas
+                        <br> Feeliz cumpleaños, querido
+                    </p>
+
+                    <p class="signature">
+                        Con cariño, siempre ♡
+                    </p>
+                </div>
+            </section>
+
+            <!-- PÁGINA 6 -->
+            <section class="page">
+                <div class="ending">
+                    <span>✿ ♡ ✿</span>
+
+                    <h2>Feliz cumpleaños</h2>
+
+                    <p>
+                        Gracias por formar parte
+                        de esta pequeña historia.
+                    </p>
+
+                    <h3>Con amor, Dalu ♡</h3>
+                </div>
+            </section>
+
+        </div>
+
+        <!-- NAVEGACIÓN -->
+        <nav class="navigation">
+
+            <button id="previous">
+                ← Anterior
+            </button>
+
+            <span id="page-number">
+                1 / 6
+            </span>
+
+            <button id="next">
+                Siguiente →
+            </button>
+
+        </nav>
+
+            <audio id="musica" src="img/musica.mp3" loop></audio>
+
+    </main>
+
+    <script src="js/main.js"></script>
+    <script src="js/aut.js"></script>
+
+</div>
+
+</body>
+</html>
